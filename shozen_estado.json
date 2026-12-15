@@ -667,9 +667,9 @@
       "precio_normal": 79990
     },
     "The Line|7257|6.5": {
-      "en_stock": false,
-      "precio": 84990,
-      "precio_avisado": null,
+      "en_stock": true,
+      "precio": 50990,
+      "precio_avisado": 50990,
       "precio_normal": 84990
     },
     "The Line|7509|8.5": {
