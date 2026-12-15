@@ -92,3 +92,5 @@
 [2026-12-01 14:25:27] OFERTA [The Line] ZAPATILLA PUMA SUEDE XL JR JOVEN | tallas 5 | $47.990 (antes $79.990) | https://www.theline.cl/396577-01-4/p
 [2026-12-10 15:00:38] OFERTA [The Line] ZAPATILLA PUMA SUEDE XL JR JOVEN | tallas 5 | $63.990 (antes $79.990) | https://www.theline.cl/396577-01-4/p
 [2026-12-14 15:50:30] OFERTA [The Line] ZAPATILLA PUMA SUEDE XL JR JOVEN | tallas 5 | $46.990 (antes $79.990) | https://www.theline.cl/396577-69-4/p
+[2026-12-15 17:40:57] DISPONIBLE EN OFERTA [Bold] 180 PRO Zapatillas Puma Hombre Blanco | tallas 10 | $57.990 (antes $94.990) | https://www.bold.cl/Categories/Genero/Hombre/Calzado-Hombre/Zapatillas-Hombre/180-PRO-Zapatillas-Puma-Hombre-Blanco/p/PM40447207
+[2026-12-15 17:40:57] DISPONIBLE EN OFERTA [Bold] Suede XL Zapatillas Puma Unisex Negro | tallas 5 | $54.990 (antes $89.990) | https://www.bold.cl/Categories/Genero/Hombre/Calzado-Hombre/Zapatillas-Hombre/Suede-XL-Zapatillas-Puma-Unisex-Negro/p/PM39520533
