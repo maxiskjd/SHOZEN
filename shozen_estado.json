@@ -145,7 +145,7 @@
       "precio_normal": null
     },
     "Bold|NIIV2857100|8.5": {
-      "en_stock": true,
+      "en_stock": false,
       "precio": 134990,
       "precio_avisado": null,
       "precio_normal": 134990
