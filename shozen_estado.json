@@ -247,7 +247,7 @@
       "precio_normal": null
     },
     "Bold|PM39764802|6.5": {
-      "en_stock": true,
+      "en_stock": false,
       "precio": 89990,
       "precio_avisado": null,
       "precio_normal": 89990
